@@ -1,0 +1,1 @@
+This repo contains various practical **Web Applications** vulnerabilty hands-on for learning purpose.
